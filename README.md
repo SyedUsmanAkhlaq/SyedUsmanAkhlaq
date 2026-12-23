@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Flutter and Django REST**
 
-Lahore, Pakistan · 6+ years shipping production mobile apps
+Lahore, Pakistan · 6+ years and 30+ projects delivered
 
 [Portfolio](https://syedusmanakhlaq.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/usman-akhlaq) · [Résumé](https://github.com/SyedUsmanAkhlaq/Portfolio/blob/main/assets/Usman_Akhlaq_Resume.pdf) · [Email](mailto:uakhlaq88@gmail.com)
 
@@ -13,7 +13,7 @@ Lahore, Pakistan · 6+ years shipping production mobile apps
 - **Lead developer** on SkillResy (current), reUNITEme, SKYWIREme and Beantown Pals, with teams of up to 8.
 - **Secure by default:** PCI-DSS compliant payments across Stripe, Google Pay and Apple Pay, AES-256 encrypted HIPAA-compliant medical records, and biometric access.
 - **Real-time:** live interview transcription and AI coaching over WebSockets, WebRTC and Agora calling, and emergency alerts with live location.
-- **Measured:** at PureLogics since May 2022 I've owned 10+ production apps, cut crash rates by 75% and response times by 30%, and mentored a team of 5.
+- **Measured:** 30+ projects delivered across three employers; at PureLogics since May 2022 I've owned 10+ production apps, cut crash rates by 75% and response times by 30%, and mentored a team of 5.
 - **AI in the product and in my workflow:** I've built with the Claude and OpenAI APIs (streaming answers, text-to-speech, live transcription), and I use Claude Code, Codex, Antigravity and Cursor day to day.
 
 ## Production apps
@@ -26,6 +26,9 @@ The source for these is private, so the live apps are the proof.
 | **reUNITEme** | Emergency coordination and health wallet: encrypted medical records, facial recognition, live-location alerts, and LifeLine, an AI assistant that streams and reads answers aloud. | Flutter, Django REST, WebSockets, AES-256, biometrics | [App Store](https://apps.apple.com/us/app/reuniteme/id6544793122) · [Google Play](https://play.google.com/store/apps/details?id=com.pl.dt.reuniteme) · [Site](https://reuniteme.app) |
 | **SKYWIREme** | Critical alerts for active threats: one message goes out by text, voice and email at once. | Flutter, REST APIs, SMS and voice | [Site](https://skywireme.com) |
 | **Beantown Pals** | Audio stories, games and rewards for kids, with parent-managed profiles and no ads. I led the build, directed the backend and UI/UX work, and was the technical contact for the client. | Flutter | [App Store](https://apps.apple.com/es/app/beantown-pals-adventure/id6787072764) · [Google Play](https://play.google.com/store/apps/details?id=com.beantown.beanTownPals) |
+| **AIOMEGA** | Health and fitness tracking: sleep, nutrition and performance, with data read in from Apple Watch and Samsung watches. I built the app's UI and API integration. | Mobile | [Google Play](https://play.google.com/store/apps/details?id=com.aioomega.pl) |
+| **340B Program Management** | Program management for the US 340B drug pricing program. I built mobile features (authentication, inventory, claims, graphs) and the backend CRUD that connects the app to incoming data. | Mobile, backend | [PureLogics page](https://purelogics.com/healthcare/340b-program-management/) |
+| **AvantGlamp** | Booking app for a luxury glamping resort at the NEC, Birmingham. I built the Flutter app with booking, pod listing and payment integrations. | Flutter | [Site](https://avantglamp.com/) |
 
 ## Experience
 
